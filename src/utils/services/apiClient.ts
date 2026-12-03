@@ -32,7 +32,7 @@ export function leerToken(): string | null {
   }
 }
 
-export const REQUEST_TIMEOUT_MS = 15000
+export const REQUEST_TIMEOUT_MS = 60000
 export const UPLOAD_TIMEOUT_MS = 120000
 export const DOWNLOAD_TIMEOUT_MS = 60000
 
