@@ -61,7 +61,7 @@ function aRegistro(
   referral: ApiReferral,
   alumno: Awaited<ReturnType<typeof listarEstudiantesApi>>[number] | undefined
 ): RegistroCanalizacion {
-  const manifestaciones = referral.manifestations.map((codigo) => etiquetasManifestacion[codigo])
+  const manifestaciones = (referral.manifestations ?? []).map((codigo) => etiquetasManifestacion[codigo])
   const descripcion = [
     referral.situationDescription,
     referral.reasonForReferral,

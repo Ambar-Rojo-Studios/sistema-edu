@@ -1,6 +1,5 @@
 import { Icon } from '../../../utils/atoms/Icon'
 import type { EstudianteApiDetalle } from '../../../utils/services/catalogosApi'
-import { ModuleCard } from '../organisms/ModuleCard'
 import { PrintBar } from '../molecules/PrintBar'
 
 interface FichaDUAPageProps {

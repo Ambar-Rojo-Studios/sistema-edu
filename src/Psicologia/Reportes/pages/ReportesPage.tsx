@@ -15,7 +15,7 @@ import type { FolioEmitido, GeneradorFormato, TipoDocumento } from '../types'
 import type { SidebarKey } from '../../../Portal/shared/types'
 
 export function ReportesPage() {
-  const [ciclo, setCiclo] = useState(escuela.ciclo)
+  const [ciclo, setCiclo] = useState<string>(escuela.ciclo)
   const [tipo, setTipo] = useState<'todos' | TipoDocumento>('todos')
   const [grupo, setGrupo] = useState('todos')
   const [busqueda, setBusqueda] = useState('')
